@@ -1,0 +1,27 @@
+# Dépendances
+/vendor/
+/node_modules/
+
+# Variables d'environnement (mots de passe, clés API)
+.env
+.env.local
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs de code
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.cache
+
+# Fichiers compilés
+/css/style.min.css
+/js/script.min.js

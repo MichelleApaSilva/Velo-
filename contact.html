@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact | Bikcraft</title>
+    <meta name="description" content="Contactez-nous. Réponses sous 24h." />
+
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="./css/style.min.css" as="style" />
+    <link rel="stylesheet" href="./css/style.min.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@1,900&family=Poppins:wght@400;600&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body id="contato">
+    <header class="header-bg">
+      <div class="header container">
+        <a href="./">
+          <img src="./img/bikcraft.svg" alt="Bikcraft" />
+        </a>
+
+        <nav aria-label="principale">
+          <ul class="header-menu font-1-m cor-0">
+            <li><a href="./velos.html">Vélos</a></li>
+            <li><a href="./assurances.html">Assurances</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="titulo-bg">
+        <div class="titulo container">
+          <p class="font-2-l-b cor-5">Réponses sous 24h</p>
+          <h1 class="font-1-xxl cor-0">
+            nous contacter<span class="cor-p1">.</span>
+          </h1>
+        </div>
+      </div>
+
+      <div class="contato container">
+        <section class="contato-dados" aria-label="Adresse">
+          <h2 class="font-1-m cor-0">Boutique en Ligne</h2>
+          <div class="contato-endereco font-2-s cor-4">
+            <p>12 Rue du Vélo</p>
+            <p>Paris - Île-de-France</p>
+            <p>France - Europe - Voie Lactée</p>
+          </div>
+          <address class="contato-meios font-2-s cor-4">
+            <a href="mailto:contact@bikcraft.fr">contact@bikcraft.fr</a>
+            <a href="mailto:assistance@bikcraft.fr">assistance@bikcraft.fr</a>
+            <a href="tel:+33199999999">+33 1 99 99 99 99</a>
+          </address>
+          <div class="contato-redes">
+            <a href="./">
+              <img src="./img/redes/instagram-p.svg" alt="Instagram" />
+            </a>
+            <a href="./">
+              <img src="./img/redes/facebook-p.svg" alt="Facebook" />
+            </a>
+            <a href="./">
+              <img src="./img/redes/youtube-p.svg" alt="Youtube" />
+            </a>
+          </div>
+        </section>
+        <section class="contato-formulario" aria-label="Formulaire">
+          <form class="form" action="./envoyer.php" method="post">
+            <div>
+              <label for="nom">Nom</label>
+              <input
+                type="text"
+                id="nom"
+                name="nom"
+                placeholder="Votre nom"
+                required
+              />
+            </div>
+            <div>
+              <label for="telephone">Téléphone</label>
+              <input
+                type="text"
+                id="telephone"
+                name="telephone"
+                placeholder="+33 6 00 00 00 00"
+              />
+            </div>
+            <div class="col-2">
+              <label for="email">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="contact@email.com"
+                required
+              />
+            </div>
+            <div class="col-2">
+              <label for="message">Message</label>
+              <textarea
+                rows="5"
+                id="message"
+                name="message"
+                placeholder="De quoi avez-vous besoin ?"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="botao col-2">
+              Envoyer le Message
+            </button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <article class="lojas container">
+      <h2 class="font-1-xxl">boutiques locales<span class="cor-p1">.</span></h2>
+      <div class="lojas-item">
+        <img
+          src="./img/lojas/paris.jpg"
+          alt="Carte indiquant l'adresse au 25 Rue du Vélo - Paris"
+        />
+        <div class="lojas-conteudo">
+          <h3 class="font-1-xl">Paris</h3>
+          <div class="lojas-dados font-2-s cor-8">
+            <p>12 Rue du Vélo</p>
+            <p>Paris - Île-de-France</p>
+          </div>
+          <div class="lojas-dados font-2-s cor-8">
+            <a href="mailto:paris@bikcraft.fr">paris@bikcraft.fr</a>
+            <a href="tel:+33199999999">+33 1 99 99 99 99</a>
+          </div>
+          <p class="lojas-tempo font-1-s">
+            <img src="./img/icones/horario.svg" alt="" />08h-18h du lun. au dim.
+          </p>
+        </div>
+      </div>
+
+      <div class="lojas-item">
+        <img
+          src="./img/lojas/lyon.jpg"
+          alt="Carte indiquant l'adresse au 25 Rue du Cycliste - Lyon"
+        />
+        <div class="lojas-conteudo">
+          <h3 class="font-1-xl">Lyon</h3>
+          <div class="lojas-dados font-2-s cor-8">
+            <p>8 Rue du Cycliste</p>
+            <p>Lyon - Auvergne-Rhône-Alpes</p>
+          </div>
+          <div class="lojas-dados font-2-s cor-8">
+            <a href="mailto:lyon@bikcraft.fr">lyon@bikcraft.fr</a>
+            <a href="tel:+33499999999">+33 4 99 99 99 99</a>
+          </div>
+          <p class="lojas-tempo font-1-s">
+            <img src="./img/icones/horario.svg" alt="" />08h-18h du lun. au dim.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <footer class="footer-bg">
+      <div class="footer container">
+        <img src="./img/bikcraft.svg" alt="Bikcraft" />
+        <div class="footer-contato">
+          <h3 class="font-2-l-b cor-0">Contact</h3>
+          <ul class="font-2-m cor-5">
+            <li><a href="tel:+33199999999">+33 1 99 99 99 99</a></li>
+            <li>
+              <a href="mailto:contact@bikcraft.fr">contact@bikcraft.fr</a>
+            </li>
+            <li>12 Rue du Vélo, Montmartre</li>
+            <li>Paris - Île-de-France</li>
+          </ul>
+          <div class="footer-redes">
+            <a href="./">
+              <img src="./img/redes/instagram.svg" alt="Instagram" />
+            </a>
+            <a href="./">
+              <img src="./img/redes/facebook.svg" alt="Facebook" />
+            </a>
+            <a href="./">
+              <img src="./img/redes/youtube.svg" alt="Youtube" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-informacoes">
+          <h3 class="font-2-l-b cor-0">Informations</h3>
+          <nav>
+            <ul class="font-1-m cor-5">
+              <li><a href="./velos.html">Vélos</a></li>
+              <li><a href="./assurances.html">Assurances</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+              <li><a href="./mentions-legales.html">Mentions Légales</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p class="footer-copy font-2-m cor-6">
+          Bikcraft © Tous droits réservés.
+        </p>
+      </div>
+    </footer>
+    <script src="./js/script.js"></script>
+    <script src="./js/formulaire.js"></script>
+  </body>
+</html>
